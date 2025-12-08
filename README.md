@@ -1,2 +1,6 @@
 # Game-Theory-Kuhn-CFR
-Code for game theory group coursework
+
+Python code for our Game Theory coursework.
+
+- `Kuhn_Code.py`: CFR implementation for standard Kuhn poker.
+- `Kuhn_Var_Code.py`: CFR implementation for the blind-asymmetric variant.
